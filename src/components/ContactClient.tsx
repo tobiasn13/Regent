@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, FormEvent } from "react";
 
 const VISIT_FAQS = [
@@ -75,7 +77,7 @@ export default function ContactClient() {
             {/* Left: Private Arrival Pavilion Portrait Card */}
             <div className="lg:col-span-5 relative min-h-[360px] sm:min-h-[480px] overflow-hidden bg-[#1a1f22]">
               <img
-                src="/assets/gallery-lobby.png"
+                src={asset("/assets/gallery-lobby.png")}
                 alt="Private Arrival Pavilion at Regent Residences Jakarta"
                 className="w-full h-full object-cover"
               />
@@ -330,7 +332,7 @@ export default function ContactClient() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             <div className="lg:col-span-7 overflow-hidden bg-[#121619] min-h-[260px] sm:min-h-[380px]">
               <img
-                src="/assets/about-us/regent-skyline.jpg"
+                src={asset("/assets/about-us/regent-skyline.jpg")}
                 alt="Regent Residences Jakarta at Mangkuluhur City Intersection"
                 className="w-full h-full object-cover"
               />

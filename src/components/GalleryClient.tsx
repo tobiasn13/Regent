@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, useEffect, useRef } from "react";
 
 interface MomentItem {
@@ -17,7 +19,7 @@ const MOMENTS: MomentItem[] = [
     title: "Mid-Autumn Celebration",
     description:
       "Celebrating the autumn moon with signature mooncakes, glowing lanterns, and warm togetherness.",
-    image: "/assets/gallery/mid-autumn.jpg",
+    image: asset("/assets/gallery/mid-autumn.jpg"),
   },
   {
     id: "little-talent",
@@ -25,7 +27,7 @@ const MOMENTS: MomentItem[] = [
     title: "Little Talents, Extraordinary Futures",
     description:
       "Nurturing young minds through creativity and the joy of discovery.",
-    image: "/assets/gallery/little-talent.jpg",
+    image: asset("/assets/gallery/little-talent.jpg"),
   },
   {
     id: "gratitude-joy",
@@ -33,7 +35,7 @@ const MOMENTS: MomentItem[] = [
     title: "An Evening of Gratitude & Joy",
     description:
       "Bringing residents together over a warm holiday feast to celebrate Thanksgiving and Christmas.",
-    image: "/assets/gallery/gratitude-joy.jpg",
+    image: asset("/assets/gallery/gratitude-joy.jpg"),
   },
   {
     id: "magic-wonder",
@@ -41,7 +43,7 @@ const MOMENTS: MomentItem[] = [
     title: "Magic, Costumes & Wonder",
     description:
       "An afternoon of imagination, playful celebration, and joyful laughter for families.",
-    image: "/assets/gallery/magic-wonder.jpg",
+    image: asset("/assets/gallery/magic-wonder.jpg"),
   },
 ];
 

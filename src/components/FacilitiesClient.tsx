@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState } from "react";
 
 interface FacilityItem {
@@ -35,31 +37,31 @@ const FACILITY_CATEGORIES: FacilityCategory[] = [
       {
         id: "spa-sauna",
         label: "Spa & Sauna",
-        image: "/assets/unit-types/penthouse.jpg",
+        image: asset("/assets/unit-types/penthouse.jpg"),
         caption: "Private Timber Sauna & Hydrotherapy Sanctuary",
       },
       {
         id: "massage",
         label: "Massage",
-        image: "/assets/unit-types/portfolio-01.jpg",
+        image: asset("/assets/unit-types/portfolio-01.jpg"),
         caption: "Private Treatment & Massage Suite",
       },
       {
         id: "cold-plunge",
         label: "Cold Plunge",
-        image: "/assets/gallery-poolside.png",
+        image: asset("/assets/gallery-poolside.png"),
         caption: "Revitalizing Cold Plunge Recovery Pool",
       },
       {
         id: "hot-jacuzzi",
         label: "Hot Jacuzzi",
-        image: "/assets/unit-types/grand-penthouse.jpg",
+        image: asset("/assets/unit-types/grand-penthouse.jpg"),
         caption: "Heated Jacuzzi Overlooking the Skyline",
       },
       {
         id: "steam",
         label: "Steam",
-        image: "/assets/unit-types/story-continues.jpg",
+        image: asset("/assets/unit-types/story-continues.jpg"),
         caption: "Aromatic Steam Room & Thermal Retreat",
       },
     ],
@@ -77,25 +79,25 @@ const FACILITY_CATEGORIES: FacilityCategory[] = [
       {
         id: "fitness-center",
         label: "Fitness Center",
-        image: "/assets/gallery-fitness.png",
+        image: asset("/assets/gallery-fitness.png"),
         caption: "State-of-the-Art Technogym Fitness Studio",
       },
       {
         id: "padel",
         label: "Padel",
-        image: "/assets/regent-tower.png",
+        image: asset("/assets/regent-tower.png"),
         caption: "Private Residents Padel Court",
       },
       {
         id: "pool",
         label: "Pool",
-        image: "/assets/gallery-poolside.png",
+        image: asset("/assets/gallery-poolside.png"),
         caption: "Resort-Style Lap & Leisure Pool",
       },
       {
         id: "yoga-studio",
         label: "Yoga Studio",
-        image: "/assets/unit-types/signature-3br.jpg",
+        image: asset("/assets/unit-types/signature-3br.jpg"),
         caption: "Sunlit Mind-Body & Yoga Studio",
       },
     ],
@@ -113,43 +115,43 @@ const FACILITY_CATEGORIES: FacilityCategory[] = [
       {
         id: "residents-lounge",
         label: "Residents Lounge",
-        image: "/assets/gallery-lobby.png",
+        image: asset("/assets/gallery-lobby.png"),
         caption: "Private Residents Lounge & Salon",
       },
       {
         id: "multifunction-area",
         label: "Multifunction Area",
-        image: "/assets/unit-types/portfolio-02.jpg",
+        image: asset("/assets/unit-types/portfolio-02.jpg"),
         caption: "Curated Multifunction Event & Dining Hall",
       },
       {
         id: "workspace",
         label: "Workspace",
-        image: "/assets/unit-types/deluxe-2br.jpg",
+        image: asset("/assets/unit-types/deluxe-2br.jpg"),
         caption: "Quiet Executive Workspace & Library",
       },
       {
         id: "terrace",
         label: "Terrace",
-        image: "/assets/unit-types/grand-penthouse.jpg",
+        image: asset("/assets/unit-types/grand-penthouse.jpg"),
         caption: "Landscaped Sky Terrace Lounge",
       },
       {
         id: "poolside",
         label: "Poolside",
-        image: "/assets/gallery-poolside.png",
+        image: asset("/assets/gallery-poolside.png"),
         caption: "Poolside Cabanas & Sun Deck",
       },
       {
         id: "private-meeting-room",
         label: "Private Meeting Room",
-        image: "/assets/unit-types/story-continues.jpg",
+        image: asset("/assets/unit-types/story-continues.jpg"),
         caption: "Confidential Boardroom & Meeting Suite",
       },
       {
         id: "pantry-kitchen",
         label: "Pantry with Kitchen Facilities",
-        image: "/assets/unit-types/hero-1.jpg",
+        image: asset("/assets/unit-types/hero-1.jpg"),
         caption: "Private Show Kitchen & Entertaining Pantry",
       },
     ],
@@ -167,19 +169,19 @@ const FACILITY_CATEGORIES: FacilityCategory[] = [
       {
         id: "indoor-playground",
         label: "Indoor Playground",
-        image: "/assets/unit-types/kids-area.jpg",
+        image: asset("/assets/unit-types/kids-area.jpg"),
         caption: "Curated Indoor Play & Discovery Room",
       },
       {
         id: "outdoor-playground",
         label: "Outdoor Playground",
-        image: "/assets/gallery-poolside.png",
+        image: asset("/assets/gallery-poolside.png"),
         caption: "Garden Outdoor Play Terrace",
       },
       {
         id: "kids-court",
         label: "Kids Court",
-        image: "/assets/unit-types/signature-3br.jpg",
+        image: asset("/assets/unit-types/signature-3br.jpg"),
         caption: "Junior Multi-Activity Court & Lounge",
       },
     ],
@@ -214,7 +216,7 @@ export default function FacilitiesClient() {
         className="relative w-full min-h-[550px] pt-[88px] flex items-center overflow-hidden bg-[#121619]"
       >
         <img
-          src="/assets/gallery-poolside.png"
+          src={asset("/assets/gallery-poolside.png")}
           alt="Regent Residences Jakarta Poolside Sanctuary"
           className="absolute inset-0 w-full h-full object-cover pointer-events-none"
         />
@@ -247,7 +249,7 @@ export default function FacilitiesClient() {
             SCROLL TO EXPLORE
           </span>
           <img
-            src="/assets/hero-arrow-down.svg"
+            src={asset("/assets/hero-arrow-down.svg")}
             alt=""
             width={9}
             height={9}

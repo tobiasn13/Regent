@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 
 const WHATSAPP_URL = "https://wa.me/62818889178";
@@ -18,7 +19,7 @@ export default function HeroSection() {
         aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
       >
-        <source src="/assets/hero-video.mp4" type="video/mp4" />
+        <source src={asset("/assets/hero-video.mp4")} type="video/mp4" />
       </video>
 
       {/* Subtle dark cinematic overlay for text legibility */}
@@ -62,7 +63,7 @@ export default function HeroSection() {
                 BOOK A PRIVATE TOUR
               </span>
               <img
-                src="/assets/hero-arrow-right.svg"
+                src={asset("/assets/hero-arrow-right.svg")}
                 alt=""
                 width={11}
                 height={11}
@@ -82,7 +83,7 @@ export default function HeroSection() {
           SCROLL TO EXPLORE
         </span>
         <img
-          src="/assets/hero-arrow-down.svg"
+          src={asset("/assets/hero-arrow-down.svg")}
           alt=""
           width={9}
           height={9}

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -20,7 +21,7 @@ export default function ArticlesPage() {
         {/* 1. Hero Section: Recent Insights */}
         <section className="relative w-full min-h-[550px] pt-[88px] flex items-center justify-center overflow-hidden bg-[#121619]">
           <img
-            src="/assets/unit-types/grand-penthouse.jpg"
+            src={asset("/assets/unit-types/grand-penthouse.jpg")}
             alt="Recent Insights — Regent Residences Jakarta"
             className="animate-slow-zoom absolute inset-0 w-full h-full object-cover pointer-events-none"
           />
@@ -49,7 +50,7 @@ export default function ArticlesPage() {
               SCROLL TO EXPLORE
             </span>
             <img
-              src="/assets/hero-arrow-down.svg"
+              src={asset("/assets/hero-arrow-down.svg")}
               alt=""
               width={9}
               height={9}
@@ -97,7 +98,7 @@ export default function ArticlesPage() {
         className="fixed bottom-6 right-6 z-40 backdrop-blur-[6px] bg-[#043640f2] border border-[#d0ddd780] flex items-center gap-[12px] px-[21px] py-[15px] shadow-[0px_12px_32px_0px_rgba(4,54,64,0.25)] hover:bg-[#043640] transition-colors"
       >
         <img
-          src="/assets/calendar-icon.svg"
+          src={asset("/assets/calendar-icon.svg")}
           alt=""
           width={14}
           height={15}

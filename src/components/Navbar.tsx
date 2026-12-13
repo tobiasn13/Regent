@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, useEffect } from "react";
 import Link from "next/link";
 
@@ -55,7 +57,7 @@ export default function Navbar() {
           >
             <span className="relative block w-[34px] h-[28px] md:w-[28px] md:h-[24px] shrink-0">
               <img
-                src="/assets/nav-menu-icon.svg"
+                src={asset("/assets/nav-menu-icon.svg")}
                 alt=""
                 width={34}
                 height={28}
@@ -75,7 +77,7 @@ export default function Navbar() {
           className="order-1 md:order-2 relative shrink-0 w-[112px] sm:w-[136px] md:w-[165px] h-auto block"
         >
           <img
-            src="/assets/regent-logo.svg"
+            src={asset("/assets/regent-logo.svg")}
             alt="REGENT"
             width={165}
             height={31}
@@ -133,7 +135,7 @@ export default function Navbar() {
                   className="inline-block focus:outline-none"
                 >
                   <img
-                    src="/assets/regent-crest.svg"
+                    src={asset("/assets/regent-crest.svg")}
                     alt="Regent"
                     width={63}
                     height={84}

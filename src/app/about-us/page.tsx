@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -45,7 +46,7 @@ export default function AboutUsPage() {
         {/* 1. Hero Section: Hospitality Without Borders (Slow Zoom-In) */}
         <section className="relative w-full min-h-[580px] pt-[88px] flex items-center overflow-hidden bg-[#121619]">
           <img
-            src="/assets/about-us/hero-hospitality.jpg"
+            src={asset("/assets/about-us/hero-hospitality.jpg")}
             alt="Hospitality Without Borders at Regent Residences Jakarta"
             className="animate-slow-zoom absolute inset-0 w-full h-full object-cover pointer-events-none"
           />
@@ -165,7 +166,7 @@ export default function AboutUsPage() {
             <div className="lg:col-span-7">
               <div className="w-full aspect-[754/483] overflow-hidden bg-[#e8dccb]">
                 <img
-                  src="/assets/about-us/private-residences.jpg"
+                  src={asset("/assets/about-us/private-residences.jpg")}
                   alt="Regent Residences Jakarta Living Salon"
                   className="w-full h-full object-cover"
                 />
@@ -221,7 +222,7 @@ export default function AboutUsPage() {
           <div className="w-full max-w-[1240px] mx-auto px-6 md:px-12 mb-10">
             <div className="w-full overflow-hidden bg-[#021f25]">
               <img
-                src="/assets/about-us/regent-skyline.jpg"
+                src={asset("/assets/about-us/regent-skyline.jpg")}
                 alt="Regent Residences Jakarta Skyline"
                 className="animate-slow-zoom w-full h-auto block"
               />
@@ -280,7 +281,7 @@ export default function AboutUsPage() {
 
             <div className="w-full">
               <img
-                src="/assets/about-us/ihg-brands-strip.png"
+                src={asset("/assets/about-us/ihg-brands-strip.png")}
                 alt="IHG Luxury & Lifestyle Brands: Six Senses, Regent, InterContinental, Voco, Vignette Collection, Kimpton, Hotel Indigo"
                 className="w-full h-auto object-contain"
               />
@@ -325,7 +326,7 @@ export default function AboutUsPage() {
         className="fixed bottom-6 right-6 z-40 backdrop-blur-[6px] bg-[#043640f2] border border-[#d0ddd780] flex items-center gap-[12px] px-[21px] py-[15px] shadow-[0px_12px_32px_0px_rgba(4,54,64,0.25)] hover:bg-[#043640] transition-colors"
       >
         <img
-          src="/assets/calendar-icon.svg"
+          src={asset("/assets/calendar-icon.svg")}
           alt=""
           width={14}
           height={15}

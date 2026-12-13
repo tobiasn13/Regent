@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, useEffect, FormEvent } from "react";
 
 const COUNTRY_CODES = [
@@ -111,7 +113,7 @@ export default function PrivateTourModal() {
         {/* Header Logo */}
         <div className="flex flex-col items-center">
           <img
-            src="/assets/regent-logo.svg"
+            src={asset("/assets/regent-logo.svg")}
             alt="REGENT"
             width={140}
             height={26}

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export default function EditorialSection() {
   return (
     <section
@@ -31,7 +32,7 @@ export default function EditorialSection() {
               Discover Our Units
             </span>
             <img
-              src="/assets/arrow-ne.svg"
+              src={asset("/assets/arrow-ne.svg")}
               alt=""
               width={10}
               height={10}
@@ -44,7 +45,7 @@ export default function EditorialSection() {
         <div className="relative flex flex-1 flex-col h-[460px] sm:h-[560px] lg:h-[622px]">
           <div className="relative bg-[#f5e6d3] border border-[#d0ddd780] flex flex-1 flex-col items-start justify-center overflow-hidden p-px w-full h-full">
             <img
-              src="/assets/regent-tower.png"
+              src={asset("/assets/regent-tower.png")}
               alt="Regent Residences Jakarta architectural tower"
               className="w-full h-full object-cover object-center"
             />

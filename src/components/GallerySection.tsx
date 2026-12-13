@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export default function GallerySection() {
   return (
     <section id="gallery" className="bg-white w-full">
@@ -14,7 +15,7 @@ export default function GallerySection() {
           {/* Large Hero Showcase Image (7 cols) */}
           <div className="relative lg:col-span-7 h-[380px] sm:h-[480px] lg:h-[592px] overflow-hidden group">
             <img
-              src="/assets/gallery-lobby.png"
+              src={asset("/assets/gallery-lobby.png")}
               alt="The Arrival Lobby"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
             />
@@ -36,7 +37,7 @@ export default function GallerySection() {
             {/* Fitness Center */}
             <div className="relative flex-1 overflow-hidden group">
               <img
-                src="/assets/gallery-fitness.png"
+                src={asset("/assets/gallery-fitness.png")}
                 alt="Fitness Center"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
               />
@@ -56,7 +57,7 @@ export default function GallerySection() {
             {/* Poolside Retreat */}
             <div className="relative flex-1 overflow-hidden group">
               <img
-                src="/assets/gallery-poolside.png"
+                src={asset("/assets/gallery-poolside.png")}
                 alt="Poolside Retreat"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
               />

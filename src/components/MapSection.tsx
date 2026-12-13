@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState } from "react";
 
 type TabId = "access" | "wellness" | "health" | "education" | "lifestyle";
@@ -295,7 +297,7 @@ export default function MapSection() {
         {/* Interactive Map Presentation */}
         <div className="relative bg-[#efe0ce] border border-[#d0ddd7] w-full h-[460px] sm:h-[560px] lg:h-[665px] overflow-hidden">
           <img
-            src="/assets/map-canvas.png"
+            src={asset("/assets/map-canvas.png")}
             alt="Map of Jakarta Golden Triangle around Regent Residences"
             className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           />

@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, useEffect } from "react";
 
 const WHATSAPP_URL = "https://wa.me/62818889178";
@@ -33,7 +35,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Grand Penthouse",
     shortLabel: "GRAND PENTHOUSE",
     title: "Grand Penthouse",
-    image: "/assets/unit-types/grand-penthouse.jpg",
+    image: asset("/assets/unit-types/grand-penthouse.jpg"),
     stat1Label: "Total Combined Interior Area",
     stat1Value: "1.014 SQM",
     stat2Label: "Suites",
@@ -47,7 +49,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Penthouse",
     shortLabel: "PENTHOUSE",
     title: "Penthouse",
-    image: "/assets/unit-types/penthouse.jpg",
+    image: asset("/assets/unit-types/penthouse.jpg"),
     stat1Label: "Interior Area",
     stat1Value: "525 SQM",
     stat2Label: "Suites",
@@ -61,7 +63,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Signature 3BR",
     shortLabel: "SIGNATURE 3BR",
     title: "Signature 3BR",
-    image: "/assets/unit-types/signature-3br.jpg",
+    image: asset("/assets/unit-types/signature-3br.jpg"),
     stat1Label: "Interior Area",
     stat1Value: "362 SQM",
     stat2Label: "Suites",
@@ -75,7 +77,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Deluxe 2BR",
     shortLabel: "DELUXE 2BR",
     title: "Deluxe 2BR",
-    image: "/assets/unit-types/deluxe-2br.jpg",
+    image: asset("/assets/unit-types/deluxe-2br.jpg"),
     stat1Label: "Interior Area",
     stat1Value: "253 SQM",
     stat2Label: "Suites",
@@ -89,7 +91,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Kids Area",
     shortLabel: "KIDS AREA",
     title: "Kids Area & Family Lounge",
-    image: "/assets/unit-types/kids-area.jpg",
+    image: asset("/assets/unit-types/kids-area.jpg"),
     stat1Label: "Dedicated Floor",
     stat1Value: "Residential Podium",
     stat2Label: "Environment",
@@ -103,7 +105,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Apartment Facilities",
     shortLabel: "APARTMENT FACILITIES",
     title: "Apartment Facilities",
-    image: "/assets/gallery-poolside.png",
+    image: asset("/assets/gallery-poolside.png"),
     stat1Label: "Amenities",
     stat1Value: "Private Club Floor",
     stat2Label: "Wellness & Leisure",
@@ -117,7 +119,7 @@ const UNITS: Record<UnitKey, UnitSpec> = {
     label: "Regent Hotel",
     shortLabel: "REGENT HOTEL",
     title: "Regent Hotel Jakarta",
-    image: "/assets/gallery-lobby.png",
+    image: asset("/assets/gallery-lobby.png"),
     stat1Label: "Hospitality",
     stat1Value: "IHG Luxury Flagship",
     stat2Label: "Privileges",
@@ -129,9 +131,9 @@ const UNITS: Record<UnitKey, UnitSpec> = {
 };
 
 const HERO_SLIDES = [
-  "/assets/unit-types/hero-1.jpg",
-  "/assets/unit-types/grand-penthouse.jpg",
-  "/assets/unit-types/penthouse.jpg",
+  asset("/assets/unit-types/hero-1.jpg"),
+  asset("/assets/unit-types/grand-penthouse.jpg"),
+  asset("/assets/unit-types/penthouse.jpg"),
 ];
 
 const PRIMARY_RESIDENCE_KEYS: UnitKey[] = [
@@ -156,16 +158,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "moie",
     name: "MOIE Living",
-    logo: "/assets/unit-types/brands/brand-moie.png",
+    logo: asset("/assets/unit-types/brands/brand-moie.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/portfolio-01.jpg",
+        image: asset("/assets/unit-types/portfolio-01.jpg"),
         caption: "MOIE Living — Bespoke Master Suite Furnishings",
       },
       {
         id: "02",
-        image: "/assets/unit-types/portfolio-02.jpg",
+        image: asset("/assets/unit-types/portfolio-02.jpg"),
         caption: "MOIE Living — Curated Salon & Lounge Seating",
       },
     ],
@@ -173,16 +175,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "magran",
     name: "Magran Living",
-    logo: "/assets/unit-types/brands/brand-magran.png",
+    logo: asset("/assets/unit-types/brands/brand-magran.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/grand-penthouse.jpg",
+        image: asset("/assets/unit-types/grand-penthouse.jpg"),
         caption: "Magran Living — Grand Penthouse Living Collection",
       },
       {
         id: "02",
-        image: "/assets/unit-types/signature-3br.jpg",
+        image: asset("/assets/unit-types/signature-3br.jpg"),
         caption: "Magran Living — Signature Suite Upholstery",
       },
     ],
@@ -190,16 +192,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "elite",
     name: "Elite",
-    logo: "/assets/unit-types/brands/brand-elite.png",
+    logo: asset("/assets/unit-types/brands/brand-elite.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/hero-1.jpg",
+        image: asset("/assets/unit-types/hero-1.jpg"),
         caption: "Elite — Architectural Dining & Kitchen Craftsmanship",
       },
       {
         id: "02",
-        image: "/assets/unit-types/deluxe-2br.jpg",
+        image: asset("/assets/unit-types/deluxe-2br.jpg"),
         caption: "Elite — Private Study & Custom Shelving",
       },
     ],
@@ -207,16 +209,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "renata",
     name: "Renata & Robyn Atelier",
-    logo: "/assets/unit-types/brands/brand-renata.png",
+    logo: asset("/assets/unit-types/brands/brand-renata.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/story-continues.jpg",
+        image: asset("/assets/unit-types/story-continues.jpg"),
         caption: "Renata & Robyn Atelier — Dusk Horizon Suite Styling",
       },
       {
         id: "02",
-        image: "/assets/unit-types/portfolio-01.jpg",
+        image: asset("/assets/unit-types/portfolio-01.jpg"),
         caption: "Renata & Robyn Atelier — Fine Textile & Art Curation",
       },
     ],
@@ -224,16 +226,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "bika",
     name: "Bika",
-    logo: "/assets/unit-types/brands/brand-bika.png",
+    logo: asset("/assets/unit-types/brands/brand-bika.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/portfolio-02.jpg",
+        image: asset("/assets/unit-types/portfolio-02.jpg"),
         caption: "Bika — Timeless Residence Living & Dining",
       },
       {
         id: "02",
-        image: "/assets/unit-types/signature-3br.jpg",
+        image: asset("/assets/unit-types/signature-3br.jpg"),
         caption: "Bika — Warm Timber & Brass Detailing",
       },
     ],
@@ -241,16 +243,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "hba",
     name: "HBA Hirsch Bedner Associates",
-    logo: "/assets/unit-types/brands/brand-hba.png",
+    logo: asset("/assets/unit-types/brands/brand-hba.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/unit-types/penthouse.jpg",
+        image: asset("/assets/unit-types/penthouse.jpg"),
         caption: "HBA — Sky Pool & Penthouse Interior Architecture",
       },
       {
         id: "02",
-        image: "/assets/gallery-lobby.png",
+        image: asset("/assets/gallery-lobby.png"),
         caption: "HBA — Grand Arrival & Residential Lobby",
       },
     ],
@@ -258,16 +260,16 @@ const COLLABORATIONS: BrandCollaboration[] = [
   {
     id: "toto",
     name: "TOTO",
-    logo: "/assets/unit-types/brands/brand-toto.png",
+    logo: asset("/assets/unit-types/brands/brand-toto.png"),
     slides: [
       {
         id: "01",
-        image: "/assets/gallery-poolside.png",
+        image: asset("/assets/gallery-poolside.png"),
         caption: "TOTO — Private Wellness & Spa Sanctuary",
       },
       {
         id: "02",
-        image: "/assets/unit-types/grand-penthouse.jpg",
+        image: asset("/assets/unit-types/grand-penthouse.jpg"),
         caption: "TOTO — Bespoke Bath & Suite Fixtures",
       },
     ],
@@ -473,7 +475,7 @@ export default function UnitTypesClient() {
             SCROLL TO EXPLORE
           </span>
           <img
-            src="/assets/hero-arrow-down.svg"
+            src={asset("/assets/hero-arrow-down.svg")}
             alt=""
             width={9}
             height={9}
@@ -489,7 +491,7 @@ export default function UnitTypesClient() {
           <div className="lg:col-span-5 flex flex-col items-center w-full">
             <div className="relative w-full max-w-[640px] lg:max-w-none mx-auto select-none">
               <img
-                src="/assets/unit-types/tower-diagram.jpg"
+                src={asset("/assets/unit-types/tower-diagram.jpg")}
                 alt="Regent Residences Jakarta Interactive Building Stack"
                 className="w-full h-auto block"
               />
@@ -745,7 +747,7 @@ export default function UnitTypesClient() {
           <div className="lg:col-span-7">
             <div className="w-full aspect-[16/10] overflow-hidden">
               <img
-                src="/assets/unit-types/story-continues.jpg"
+                src={asset("/assets/unit-types/story-continues.jpg")}
                 alt="Regent Hotel Jakarta Horizon Suite"
                 className="w-full h-full object-cover"
               />

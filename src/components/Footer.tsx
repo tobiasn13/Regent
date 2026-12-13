@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 
 const WHATSAPP_URL = "https://wa.me/62818889178";
@@ -13,7 +14,7 @@ export default function Footer() {
             <div className="flex flex-col gap-[14px] items-start shrink-0 lg:w-[24%]">
               <div className="flex flex-col gap-[8px] items-start">
                 <img
-                  src="/assets/footer-regent-logo.svg"
+                  src={asset("/assets/footer-regent-logo.svg")}
                   alt="REGENT"
                   width={190}
                   height={36}
@@ -36,7 +37,7 @@ export default function Footer() {
                   className="block w-[112px] xl:w-[120px] hover:opacity-85 transition-opacity"
                 >
                   <img
-                    src="/assets/kgg-logo.svg"
+                    src={asset("/assets/kgg-logo.svg")}
                     alt="KG Global"
                     width={120}
                     height={28}
@@ -150,7 +151,7 @@ export default function Footer() {
                     className="w-[26px] h-[26px] hover:opacity-80 transition-opacity"
                   >
                     <img
-                      src="/assets/social-instagram.svg"
+                      src={asset("/assets/social-instagram.svg")}
                       alt="Instagram"
                       width={26}
                       height={26}
@@ -165,7 +166,7 @@ export default function Footer() {
                     className="w-[26px] h-[26px] hover:opacity-80 transition-opacity"
                   >
                     <img
-                      src="/assets/social-youtube.svg"
+                      src={asset("/assets/social-youtube.svg")}
                       alt="YouTube"
                       width={26}
                       height={26}
@@ -180,7 +181,7 @@ export default function Footer() {
                     className="w-[26px] h-[26px] hover:opacity-80 transition-opacity"
                   >
                     <img
-                      src="/assets/social-facebook.svg"
+                      src={asset("/assets/social-facebook.svg")}
                       alt="Facebook"
                       width={26}
                       height={26}
@@ -195,7 +196,7 @@ export default function Footer() {
           {/* Bottom Divider & Legal */}
           <div className="flex flex-col gap-[16px] items-start w-full">
             <img
-              src="/assets/footer-divider.svg"
+              src={asset("/assets/footer-divider.svg")}
               alt=""
               className="w-full h-px object-cover"
             />
@@ -216,7 +217,7 @@ export default function Footer() {
                   VISIT IHG HOTEL &amp; RESORTS GLOBAL
                 </span>
                 <img
-                  src="/assets/footer-arrow-ne.svg"
+                  src={asset("/assets/footer-arrow-ne.svg")}
                   alt=""
                   width={10}
                   height={10}

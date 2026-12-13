@@ -1,5 +1,7 @@
 "use client";
 
+import { asset } from "@/lib/asset";
+
 import { useState, useRef, useEffect } from "react";
 
 interface ArticleItem {
@@ -20,7 +22,7 @@ const FEATURED_ARTICLES: ArticleItem[] = [
       "Another milestone in Jakarta's evolving skyline as Office One Mangkuluhur City reaches its topping-off stage. Bringing the vision of a distinguished business destination one step closer to completion.",
     readTime: "2 Min Read",
     meta: "2016 | Media Indonesia",
-    image: "/assets/unit-types/hero-1.jpg",
+    image: asset("/assets/unit-types/hero-1.jpg"),
     body: [
       "Another milestone in Jakarta's evolving skyline as Office One Mangkuluhur City reaches its topping-off stage, bringing the vision of a distinguished business and residential destination in the Golden Triangle one step closer to completion.",
       "Integrated within the Mangkuluhur City mixed-use precinct on Jalan Gatot Subroto, the development pairs Grade-A commercial architecture with the private sanctuary of Regent Residences Jakarta.",
@@ -33,7 +35,7 @@ const FEATURED_ARTICLES: ArticleItem[] = [
       "A new chapter of refined living begins as Regent Residences welcomes its first homeowners. Marking a significant milestone in bringing exceptional residences to life.",
     readTime: "3 Min Read",
     meta: "2019 | Kompas.com Property",
-    image: "/assets/about-us/regent-skyline.jpg",
+    image: asset("/assets/about-us/regent-skyline.jpg"),
     body: [
       "A new chapter of refined living begins as Regent Residences Jakarta welcomes its first homeowners, marking a significant milestone in bringing Indonesia's first Regent-branded private residences to life.",
       "With bespoke interior craftsmanship, private lift lobbies, and direct access to dedicated residential concierge services, each residence delivers an unhurried standard of urban sanctuary.",
@@ -46,7 +48,7 @@ const FEATURED_ARTICLES: ArticleItem[] = [
       "Experience a new level of elevated living, where refined interiors, breathtaking views, and exceptional comfort come together above the city.",
     readTime: "3 Min Read",
     meta: "2026 | Regent Residences",
-    image: "/assets/unit-types/penthouse.jpg",
+    image: asset("/assets/unit-types/penthouse.jpg"),
     body: [
       "Occupying the highest floors of Regent Residences Jakarta, the Penthouse and Grand Penthouse collection offers sweeping panoramic views across Jakarta's Golden Triangle.",
       "Generous double-aspect entertaining salons, private sky pools, and customizable suite layouts create a rarefied residential canvas above the metropolis.",
@@ -59,7 +61,7 @@ const FEATURED_ARTICLES: ArticleItem[] = [
       "Discover a private sanctuary where timeless elegance meets thoughtful details, creating an extraordinary living experience in the heart of Jakarta.",
     readTime: "10 Min Read",
     meta: "2024 | Mobiliari",
-    image: "/assets/unit-types/signature-3br.jpg",
+    image: asset("/assets/unit-types/signature-3br.jpg"),
     body: [
       "Thoughtful materiality, warm timber millwork, natural stone surfaces, and curated collaborations with leading design houses define every corner of Regent Residences Jakarta.",
       "Designed for serene daily living as well as effortless entertaining, each residence balances architectural poise with intimate residential warmth.",
@@ -77,7 +79,7 @@ const LATEST_ESSAYS: ArticleItem[] = [
       "Inside the private residential community and bespoke privileges curated for Regent homeowners.",
     readTime: "3 Min Read",
     meta: "2023 | IDN Times",
-    image: "/assets/gallery-lobby.png",
+    image: asset("/assets/gallery-lobby.png"),
     body: [
       "Ownership at Regent Residences Jakarta extends beyond architectural space into a private circle of hospitality, wellness, and curated residential gatherings.",
       "From seasonal celebrations to private advisory and IHG global recognition, every detail is tailored to effortless living.",
@@ -92,7 +94,7 @@ const LATEST_ESSAYS: ArticleItem[] = [
       "How KG Global's flagship partnership with Regent sets a benchmark for ultra-luxury branded living in Indonesia.",
     readTime: "5 Min Read",
     meta: "2016 | Business Times",
-    image: "/assets/unit-types/deluxe-2br.jpg",
+    image: asset("/assets/unit-types/deluxe-2br.jpg"),
     body: [
       "Shaped by KG Global's long-term vision for Jakarta's Golden Triangle, Regent Residences Jakarta introduces an international standard of branded residential ownership.",
       "Combining prime connectivity along Jalan Gatot Subroto with low-density privacy and five-star hospitality infrastructure, the development continues to stand apart in the capital.",
@@ -108,7 +110,7 @@ const EXTRA_ESSAYS: ArticleItem[] = [
       "Regent Residences Jakarta redefines ultra-luxury living through bespoke hospitality and unparalleled tranquility.",
     readTime: "5 Min Read",
     meta: "2026 | Regent Residences",
-    image: "/assets/unit-types/story-continues.jpg",
+    image: asset("/assets/unit-types/story-continues.jpg"),
     body: [
       "Today, the Regent footprint is meticulously expanding across the world's most coveted destinations—from Hong Kong, Singapore, and Taipei to Phu Quoc, Cannes, Tivat, Kyoto, Shanghai, Bali, and Jakarta.",
       "Driven by the philosophy of Elevating Above the Noise, Regent Residences Jakarta delivers quiet, intimate, and bespoke luxury as the flagship ultra-luxury brand within the IHG portfolio.",
@@ -336,7 +338,7 @@ export default function ArticlesClient() {
 
             <div className="w-full aspect-[16/10] overflow-hidden bg-[#e8dccb] mb-8">
               <img
-                src="/assets/unit-types/story-continues.jpg"
+                src={asset("/assets/unit-types/story-continues.jpg")}
                 alt="Regent: The Flagship of Ultra-Luxury"
                 className="w-full h-full object-cover"
               />
