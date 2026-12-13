@@ -77,7 +77,7 @@ export default function ContactClient() {
             {/* Left: Private Arrival Pavilion Portrait Card */}
             <div className="lg:col-span-5 relative min-h-[360px] sm:min-h-[480px] overflow-hidden bg-[#1a1f22]">
               <img
-                src={asset("/assets/gallery-lobby.png")}
+                src={asset("/assets/contact-us/private-arrival.jpg")}
                 alt="Private Arrival Pavilion at Regent Residences Jakarta"
                 className="w-full h-full object-cover"
               />
@@ -332,7 +332,7 @@ export default function ContactClient() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             <div className="lg:col-span-7 overflow-hidden bg-[#121619] min-h-[260px] sm:min-h-[380px]">
               <img
-                src={asset("/assets/about-us/regent-skyline.jpg")}
+                src={asset("/assets/contact-us/semanggi-intersection.jpg")}
                 alt="Regent Residences Jakarta at Mangkuluhur City Intersection"
                 className="w-full h-full object-cover"
               />
@@ -366,7 +366,7 @@ export default function ContactClient() {
                   <div className="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-2">
                     <span className="sm:col-span-4 text-[#7a8688] uppercase">VALET:</span>
                     <span className="sm:col-span-8 text-[#043640]">
-                      Private Porte Cochère at REGENT TOWER
+                      Private Porte-Cochère at REGENT TOWER
                     </span>
                   </div>
                 </div>
@@ -412,7 +412,7 @@ export default function ContactClient() {
                     aria-expanded={isOpen}
                     className="w-full flex items-center justify-between gap-4 px-7 py-5 text-left cursor-pointer"
                   >
-                    <span className="font-engravers text-[14px] md:text-[16px] tracking-[0.6px] text-[#043640]">
+                    <span className="font-engravers text-[16px] md:text-[20px] tracking-[0.6px] text-[#043640]">
                       {item.q}
                     </span>
                     <span className="font-engravers text-[18px] text-[#043640] shrink-0">

@@ -21,7 +21,7 @@ export default function ContactUsPage() {
         {/* 1. Hero Section: Get in Touch */}
         <section className="relative w-full min-h-[550px] pt-[88px] flex items-center overflow-hidden bg-[#121619]">
           <img
-            src={asset("/assets/unit-types/hero-1.jpg")}
+            src={asset("/assets/contact-us/hero-contact.jpg")}
             alt="Regent Residences Jakarta Private Conversation"
             className="animate-slow-zoom absolute inset-0 w-full h-full object-cover pointer-events-none"
           />
