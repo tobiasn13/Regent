@@ -2,7 +2,7 @@
 
 import { asset } from "@/lib/asset";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 
 const WHATSAPP_URL = "https://wa.me/62818889178";
@@ -21,12 +21,27 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [language, setLanguage] = useState<"English" | "Bahasa">("English");
   const [scrolled, setScrolled] = useState(false);
+  const [hiddenOnMobile, setHiddenOnMobile] = useState(false);
+  const lastScrollY = useRef(0);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => {
+      const currentY = window.scrollY;
+      setScrolled(currentY > 40);
+
+      if (currentY <= 40 || menuOpen) {
+        setHiddenOnMobile(false);
+      } else if (currentY > lastScrollY.current + 6) {
+        setHiddenOnMobile(true);
+      } else if (currentY < lastScrollY.current - 6) {
+        setHiddenOnMobile(false);
+      }
+      lastScrollY.current = currentY;
+    };
+
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [menuOpen]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -41,7 +56,9 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 h-[72px] md:h-[88px] flex items-center justify-between px-5 md:px-6 lg:px-[48px] py-[8px] transition-colors duration-300 backdrop-blur-[25px] ${
+        className={`fixed top-0 left-0 right-0 z-50 h-[72px] md:h-[88px] flex items-center justify-between px-5 md:px-6 lg:px-[48px] py-[8px] transition-all duration-300 backdrop-blur-[25px] ${
+          hiddenOnMobile ? "-translate-y-full md:translate-y-0" : "translate-y-0"
+        } ${
           scrolled
             ? "bg-[#043640]/85 border-b border-white/10"
             : "bg-[#ffffff1a]"
