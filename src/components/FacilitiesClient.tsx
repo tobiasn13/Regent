@@ -296,21 +296,23 @@ export default function FacilitiesClient() {
 
         const imageColumn = (
           <div className="lg:col-span-7">
-            <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#e8e3d9] shadow-sm">
-              <img
-                src={activeItem.image}
-                alt={`${category.title} — ${activeItem.label}`}
-                className="w-full h-full object-cover transition-all duration-500"
-              />
+            <div className="relative w-full">
+              <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#e8e3d9] shadow-sm">
+                <img
+                  src={activeItem.image}
+                  alt={`${category.title} — ${activeItem.label}`}
+                  className="w-full h-full object-cover transition-all duration-500"
+                />
 
-              {/* Subtle bottom gradient for pill legibility */}
-              <div
-                aria-hidden="true"
-                className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/55 via-black/20 to-transparent pointer-events-none"
-              />
+                {/* Subtle bottom gradient for pill legibility (desktop overlay only) */}
+                <div
+                  aria-hidden="true"
+                  className="hidden md:block absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/55 via-black/20 to-transparent pointer-events-none"
+                />
+              </div>
 
-              {/* Overlaid Clickable Facility Pills */}
-              <div className="absolute inset-x-4 bottom-5 flex flex-wrap items-center justify-center gap-2.5 z-10">
+              {/* Facility Pills: below photo on mobile, overlaid at bottom on desktop */}
+              <div className="mt-3 flex flex-wrap items-center justify-start gap-2 md:mt-0 md:absolute md:inset-x-4 md:bottom-5 md:justify-center md:gap-2.5 z-10">
                 {category.items.map((item) => {
                   const isActive = item.id === activeItem.id;
                   return (
@@ -319,10 +321,10 @@ export default function FacilitiesClient() {
                       type="button"
                       onClick={() => handleSelectFacility(category.id, item.id)}
                       aria-pressed={isActive}
-                      className={`font-engravers text-[12px] md:text-[13px] tracking-[1.1px] uppercase px-4 py-2 transition-all cursor-pointer ${
+                      className={`font-engravers text-[11px] md:text-[13px] tracking-[1px] md:tracking-[1.1px] uppercase px-3 py-1.5 md:px-4 md:py-2 border border-[#043640]/15 md:border-0 transition-all cursor-pointer ${
                         isActive
                           ? "bg-[#043640] text-white shadow-md"
-                          : "bg-white/95 text-[#043640] hover:bg-[#d0ddd7]"
+                          : "bg-white text-[#043640] md:bg-white/95 hover:bg-[#d0ddd7]"
                       }`}
                     >
                       {item.label}
